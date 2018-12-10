@@ -1,1 +1,1 @@
-
+Laut unseres Programmierlehrers Professor M. Y. Fault, weist unser Programm einen Fehler auf. Er behaupte, es würde nicht kompilieren. Überzeugt von der Fehlerlosigkeit unseres Programmes, welche auf mehreren Tests gründet, haben wir das Programm hier in unserem Repository abgegeben. Kannst du herausfinden, warum das Programm nicht funktioniert und WER dafür verantwortlich ist?
