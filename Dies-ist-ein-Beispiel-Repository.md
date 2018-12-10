@@ -1,1 +1,0 @@
-Das ist ein Beispiel-Repository, um Dir näher zu bringen, wie die Versionskontrolle mit Git funktioniert.
